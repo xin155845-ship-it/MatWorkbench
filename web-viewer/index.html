@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>MatWorkbench · Three.js安装验证</title>
+    <style>
+      :root { color-scheme: light; font: 15px/1.5 "Segoe UI", "Microsoft YaHei UI", sans-serif; color: #202329; background: #f2f3f5; }
+      body { margin: 0; padding: 24px; }
+      main { max-width: 960px; margin: auto; }
+      h1 { font-size: 22px; font-weight: 600; margin: 0 0 8px; }
+      p { margin: 0 0 16px; color: #606773; }
+      #viewport { height: min(55vh, 440px); background: #fff; border: 1px solid #dde1e6; border-radius: 8px; overflow: hidden; }
+      canvas { display: block; }
+      .actions { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
+      button { font: inherit; padding: 7px 16px; border: 1px solid #59616b; border-radius: 5px; background: #fff; cursor: pointer; }
+      button:focus-visible { outline: 2px solid #202329; outline-offset: 3px; }
+      pre { font: 13px/1.5 Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Three.js与后处理渲染验证</h1>
+      <p>独立测试场景，不包含材料结构或计算数据。</p>
+      <div id="viewport" aria-label="三维渲染验证画布"></div>
+      <div class="actions"><button id="bloom" type="button" aria-pressed="true">关闭辉光</button><span id="status" role="status">正在初始化</span></div>
+      <pre id="report"></pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

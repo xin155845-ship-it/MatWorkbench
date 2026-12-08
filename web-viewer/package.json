@@ -1,0 +1,22 @@
+{
+  "name": "matworkbench-web-viewer-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolated Three.js and Vite installation verification; not the production desktop renderer.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "verify": "node scripts/verify-versions.mjs"
+  },
+  "dependencies": {
+    "three": "0.186.0"
+  },
+  "devDependencies": {
+    "vite": "8.3.5"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

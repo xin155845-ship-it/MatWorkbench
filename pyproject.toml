@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "matworkbench"
+version = "0.6.1"
+description = "Windows semiconductor modelling and reproducible simulation workbench"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "ase>=3.26,<4", "numpy>=2,<3", "pydantic>=2.11,<3",
+  "fastapi>=0.115,<1", "uvicorn>=0.34,<1", "httpx>=0.28,<1",
+  "psutil>=7,<8", "filelock>=3.18,<4"
+]
+
+[project.optional-dependencies]
+desktop = ["PySide6-Essentials>=6.9,<7", "vtk>=9.4,<10", "matplotlib>=3.10,<4"]
+materials = ["pymatgen>=2025"]
+test = ["pytest>=8.3,<10"]
+aiida = ["aiida-core>=2.9,<2.10", "aiida-quantumespresso>=4.12,<5"]
+
+[project.scripts]
+matworkbench = "matwork.__main__:main"
+
+[project.entry-points."aiida.calculations"]
+"matwork.raw" = "matwork.aiida_plugin:MatworkCalcJob"
+
+[project.entry-points."aiida.parsers"]
+"matwork.raw" = "matwork.aiida_plugin:MatworkParser"
+
+[project.entry-points."aiida.workflows"]
+"matwork.local_study" = "matwork.aiida_plugin:LocalStudyWorkChain"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/matwork"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+extend-exclude = ["scripts/third_party_licenses"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+

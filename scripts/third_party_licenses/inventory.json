@@ -1,0 +1,450 @@
+[
+  {
+    "name": "altgraph",
+    "version": "0.17.5",
+    "license_expression": null,
+    "files": [
+      "altgraph/altgraph-0.17.5.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "annotated-doc",
+    "version": "0.0.5",
+    "license_expression": "MIT",
+    "files": [
+      "annotated-doc/annotated_doc-0.0.5.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "license_expression": "MIT",
+    "files": [
+      "annotated-types/annotated_types-0.8.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "anyio",
+    "version": "4.15.1",
+    "license_expression": "MIT",
+    "files": [
+      "anyio/anyio-4.15.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "ase",
+    "version": "3.29.0",
+    "license_expression": "LGPL-2.1-or-later",
+    "files": [
+      "ase/ase-3.29.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "certifi",
+    "version": "2026.7.22",
+    "license_expression": null,
+    "files": [
+      "certifi/certifi-2026.7.22.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "click",
+    "version": "8.5.0",
+    "license_expression": "BSD-3-Clause",
+    "files": [
+      "click/click-8.5.0.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "license_expression": null,
+    "files": [
+      "colorama/colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "contourpy",
+    "version": "1.4.0",
+    "license_expression": "BSD-3-Clause",
+    "files": [
+      "contourpy/contourpy-1.4.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "cycler",
+    "version": "0.12.1",
+    "license_expression": null,
+    "files": [
+      "cycler/cycler-0.12.1.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "fastapi",
+    "version": "0.143.1",
+    "license_expression": "MIT",
+    "files": [
+      "fastapi/fastapi-0.143.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "filelock",
+    "version": "3.32.7",
+    "license_expression": "MIT",
+    "files": [
+      "filelock/filelock-3.32.7.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "fonttools",
+    "version": "4.67.0",
+    "license_expression": null,
+    "files": [
+      "fonttools/fonttools-4.67.0.dist-info/licenses/LICENSE",
+      "fonttools/fonttools-4.67.0.dist-info/licenses/LICENSE.external"
+    ]
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0",
+    "license_expression": null,
+    "files": [
+      "h11/h11-0.16.0.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "httpcore",
+    "version": "1.0.9",
+    "license_expression": "BSD-3-Clause",
+    "files": [
+      "httpcore/httpcore-1.0.9.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "httpx",
+    "version": "0.28.1",
+    "license_expression": null,
+    "files": [
+      "httpx/httpx-0.28.1.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "idna",
+    "version": "3.20",
+    "license_expression": "BSD-3-Clause",
+    "files": [
+      "idna/idna-3.20.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "iniconfig",
+    "version": "2.3.1",
+    "license_expression": "MIT",
+    "files": [
+      "iniconfig/iniconfig-2.3.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "kiwisolver",
+    "version": "1.5.1",
+    "license_expression": null,
+    "files": [
+      "kiwisolver/kiwisolver-1.5.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "matplotlib",
+    "version": "3.11.2",
+    "license_expression": null,
+    "files": [
+      "matplotlib/matplotlib-3.11.2.dist-info/LICENSE",
+      "matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU",
+      "matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX"
+    ]
+  },
+  {
+    "name": "numpy",
+    "version": "2.5.4",
+    "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "files": [
+      "numpy/numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "numpy/numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "numpy/numpy/_core/include/numpy/random/LICENSE.txt",
+      "numpy/numpy/ma/LICENSE",
+      "numpy/numpy/random/LICENSE.md"
+    ]
+  },
+  {
+    "name": "opentelemetry-api",
+    "version": "1.45.1",
+    "license_expression": "Apache-2.0",
+    "files": [
+      "opentelemetry-api/opentelemetry_api-1.45.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "packaging",
+    "version": "26.3",
+    "license_expression": "Apache-2.0 OR BSD-2-Clause",
+    "files": [
+      "packaging/packaging-26.3.dist-info/licenses/LICENSE",
+      "packaging/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+      "packaging/packaging-26.3.dist-info/licenses/LICENSE.BSD"
+    ]
+  },
+  {
+    "name": "pefile",
+    "version": "2024.8.26",
+    "license_expression": null,
+    "files": [
+      "pefile/pefile-2024.8.26.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "pillow",
+    "version": "12.3.0",
+    "license_expression": "MIT-CMU",
+    "files": [
+      "pillow/pillow-12.3.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pip",
+    "version": "25.0.1",
+    "license_expression": null,
+    "files": [
+      "pip/pip-25.0.1.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "pluggy",
+    "version": "1.7.0",
+    "license_expression": null,
+    "files": [
+      "pluggy/pluggy-1.7.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2",
+    "license_expression": null,
+    "files": [
+      "psutil/psutil-7.2.2.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.1",
+    "license_expression": "MIT",
+    "files": [
+      "pydantic/pydantic-2.14.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.50.1",
+    "license_expression": "MIT",
+    "files": [
+      "pydantic_core/pydantic_core-2.50.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "license_expression": "BSD-2-Clause",
+    "files": [
+      "Pygments/pygments-2.21.0.dist-info/licenses/AUTHORS",
+      "Pygments/pygments-2.21.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pyinstaller",
+    "version": "6.22.3",
+    "license_expression": null,
+    "files": [
+      "pyinstaller/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt"
+    ]
+  },
+  {
+    "name": "pyinstaller-hooks-contrib",
+    "version": "2026.8",
+    "license_expression": null,
+    "files": [
+      "pyinstaller-hooks-contrib/pyinstaller_hooks_contrib-2026.8.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pyparsing",
+    "version": "3.3.3",
+    "license_expression": "MIT",
+    "files": [
+      "pyparsing/pyparsing-3.3.3.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "PySide6_Essentials",
+    "version": "6.12.0",
+    "license_expression": null,
+    "files": [
+      "PySide6_Essentials/pyside6_essentials-6.12.0.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+    ]
+  },
+  {
+    "name": "pytest",
+    "version": "9.1.1",
+    "license_expression": "MIT",
+    "files": [
+      "pytest/pytest-9.1.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "python-dateutil",
+    "version": "2.9.0.post0",
+    "license_expression": null,
+    "files": [
+      "python-dateutil/python_dateutil-2.9.0.post0.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "pywin32-ctypes",
+    "version": "0.2.3",
+    "license_expression": null,
+    "files": [
+      "pywin32-ctypes/pywin32_ctypes-0.2.3.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "ruff",
+    "version": "0.17.0",
+    "license_expression": "MIT",
+    "files": [
+      "ruff/ruff-0.17.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "scipy",
+    "version": "1.18.1",
+    "license_expression": null,
+    "files": [
+      "scipy/scipy-1.18.1.dist-info/LICENSE.txt",
+      "scipy/scipy/_lib/_uarray/LICENSE",
+      "scipy/scipy/fft/_duccfft/LICENSE.md",
+      "scipy/scipy/integrate/LICENSE_DOP",
+      "scipy/scipy/spatial/qhull_src/COPYING_QHULL.txt"
+    ]
+  },
+  {
+    "name": "setuptools",
+    "version": "84.0.0",
+    "license_expression": "MIT",
+    "files": [
+      "setuptools/setuptools-84.0.0.dist-info/licenses/LICENSE",
+      "setuptools/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+      "setuptools/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+      "setuptools/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+      "setuptools/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+      "setuptools/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+      "setuptools/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+      "setuptools/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+      "setuptools/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE",
+      "setuptools/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE",
+      "setuptools/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD",
+      "setuptools/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+      "setuptools/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+      "setuptools/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+      "setuptools/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE",
+      "setuptools/setuptools/config/NOTICE",
+      "setuptools/setuptools/config/_validate_pyproject/NOTICE"
+    ]
+  },
+  {
+    "name": "shiboken6",
+    "version": "6.12.0",
+    "license_expression": null,
+    "files": [
+      "shiboken6/shiboken6-6.12.0.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+    ]
+  },
+  {
+    "name": "six",
+    "version": "1.17.0",
+    "license_expression": null,
+    "files": [
+      "six/six-1.17.0.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "starlette",
+    "version": "1.8.0",
+    "license_expression": "BSD-3-Clause",
+    "files": [
+      "starlette/starlette-1.8.0.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.4",
+    "license_expression": "MIT",
+    "files": [
+      "typing-inspection/typing_inspection-0.4.4.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "license_expression": "PSF-2.0",
+    "files": [
+      "typing_extensions/typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.54.0",
+    "license_expression": "BSD-3-Clause",
+    "files": [
+      "uvicorn/uvicorn-0.54.0.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "vtk",
+    "version": "9.7.1",
+    "license_expression": null,
+    "files": [
+      "vtk/vtk-9.7.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "CPython",
+    "version": "3.12.14",
+    "files": [
+      "Python-LICENSE.txt"
+    ]
+  },
+  {
+    "name": "Qt/PySide6 open-source license originals",
+    "version": "6.12.0",
+    "source_tag": "v6.12.0",
+    "files": [
+      "Qt-6.12.0/LGPL-3.0-only.txt",
+      "Qt-6.12.0/GPL-3.0-only.txt",
+      "Qt-6.12.0/GPL-2.0-only.txt",
+      "Qt-6.12.0/source_manifest.json"
+    ],
+    "provenance": "Qt-6.12.0/source_manifest.json"
+  }
+]

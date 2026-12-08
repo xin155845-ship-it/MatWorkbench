@@ -1,0 +1,20 @@
+MatWorkbench
+Copyright 2026 MatWorkbench contributors
+
+The original MatWorkbench source code is licensed under the Apache License,
+Version 2.0. See LICENSE for its full terms.
+
+Third-party software, simulation engines, pseudopotentials, potentials, model
+weights and datasets are subject to their own licenses. This NOTICE does not
+relicense them. See THIRD_PARTY_NOTICES.md and the license material supplied
+with each exact distribution.
+
+The use of names such as Quantum ESPRESSO, LAMMPS, AiiDA, Qt, PySide, VTK and ASE
+identifies interoperating projects. No endorsement by those projects is implied.
+
+Bundled simulation data reside in matwork/resources/library. Original UPF/SW
+files retain their upstream bytes and notices. The versioned manifest records
+authors, source URLs, citations, checksums, and individual licenses. PseudoDojo
+data are CC-BY-4.0; SSSP includes families governed by CC-BY, CC-BY-SA and GPL
+licenses, as specified in SSSP-LICENSE.txt; LAMMPS Si.sw retains its GPL terms.
+These data are an aggregation and are not relicensed under Apache-2.0.
